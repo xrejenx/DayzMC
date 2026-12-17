@@ -8,6 +8,10 @@ Internal reference docs for the DazyMC launcher.
 - [`data/DATA_FOLDER.md`](data/DATA_FOLDER.md) — `dayz-mc/` directory layout, `launcher.conf`, `Users/*.json`
 - [`routing/STARTUP_FLOW.md`](routing/STARTUP_FLOW.md) — Login → Engine Select → Dashboard startup routing
 
+## Plans
+
+- [`plans/2026-12-17-java-on-mobile/`](plans/2026-12-17-java-on-mobile/README.md) — run Minecraft: Java Edition on-device on Android (bundled JRE, JNI loader, touch input, GLes3 bridge)
+
 ## Conventions
 
 - Logs use `[HH:MM:SS] [LEVEL] [module] : message` format.
